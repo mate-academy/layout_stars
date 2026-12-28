@@ -4,7 +4,6 @@ body {
 
 .stars {
   display: flex;
-  width: 91px;
 }
 
 .stars__star {
