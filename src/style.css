@@ -3,7 +3,8 @@ body {
 }
 
 .stars {
-  display: inline-flex;
+  display: flex;
+  width: 96px;
 }
 
 .stars__star {
