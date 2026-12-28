@@ -4,17 +4,17 @@ body {
 
 .stars {
   display: flex;
-  width: 96px;
+  width: 91px;
 }
 
 .stars__star {
-  width: 16px;
-  height: 16px;
+  width: 15px;
+  height: 15px;
   margin-right: 4px;
   background-image: url("./images/star.svg");
   background-repeat: no-repeat;
   background-position: center;
-  background-size: contain;
+  background-size: 13px 12px;
 }
 
 .stars__star:last-child {
