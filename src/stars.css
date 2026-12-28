@@ -9,7 +9,6 @@
   background-image: url('./images/star.svg');
   background-repeat: no-repeat;
   background-position: center;
-  background-size: 60%;
 }
 
 .stars__star:last-child {
